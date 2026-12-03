@@ -8,3 +8,10 @@ NIM: [2605112108]
 
 Respository Latihan Git dan GitHub untuk mata kuliah PTIK
 
+## Riwayat Praktikum
+
+-Pertemuan ini: belajar dasar Git
+
+-Target: memahami add, commit, log, dan push
+
+## Laporan Praktikum
